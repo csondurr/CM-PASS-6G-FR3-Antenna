@@ -5,6 +5,8 @@
 [![DC Power](https://img.shields.io/badge/DC%20Power-0%20W%20(100%25%20Passive)-2e7d32)](https://github.com/csondurr/CM-PASS-6G-FR3-Antenna)
 [![Solver](https://img.shields.io/badge/Full--Wave-CST%20Studio%20Suite%202025-b45309)](https://github.com/csondurr/CM-PASS-6G-FR3-Antenna)
 
+![CM-PASS 6G FR3 Passive Chiral-Metasurface Dielectric Pinching Antenna](figures/cover.jpg)
+
 > **Intellectual Property & Academic Notice:** This repository documents the physical architecture, full-wave electromagnetic verification, and system-level engineering results of the **CM-PASS** research project by **Cem Sondur**. To protect ongoing academic publication and hardware IP, **CST/CAD project files, exact resonator and matching-network dimensions, fabrication tolerances, and manufacturing BOM/DFM packages are intentionally withheld.**
 
 ---
