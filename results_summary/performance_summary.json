@@ -1,0 +1,32 @@
+{
+  "project": "CM-PASS: Chiral-Metasurface-Loaded Dielectric Pinching Antenna (6G FR3, 10-12 GHz)",
+  "ip_notice": "Sanitized performance metrics only. Exact CAD/CST dimensions, substrate stackup details, and matching geometry are withheld.",
+  "single_publication_model_11p00GHz": {
+    "solver": "CST Studio Suite 2025 Time-Domain (-40 dB, 13-cpw fine mesh, detached clean ports)",
+    "S11_co_dB": -16.53,
+    "VSWR": 1.35,
+    "S11_10dB_bandwidth_MHz": 744,
+    "S21_co_dB": -15.02,
+    "S21_xmode_dB": -19.64,
+    "broadside_AR_dB": 0.81,
+    "broadside_XPD_dB": 26.67,
+    "radiation_efficiency_pct": 62.12,
+    "total_efficiency_pct": 57.54
+  },
+  "tapered_3clip_helicity_flip_11p25GHz": {
+    "LHCP_nominal": {
+      "S11_dB": -17.54,
+      "S21_dB": -14.81,
+      "peak_3d_LHCP_dBic": 8.18,
+      "peak_3d_AR_dB": 2.13,
+      "peak_3d_XPD_dB": 18.27
+    },
+    "RHCP_180deg_flipped": {
+      "S11_dB": -17.54,
+      "S21_dB": -14.81,
+      "peak_3d_RHCP_dBic": 8.18,
+      "peak_3d_AR_dB": 2.13,
+      "peak_3d_XPD_dB": 18.26
+    }
+  }
+}
